@@ -904,5 +904,7 @@ VITE_API_URL=http://localhost:3001
 This project is licensed under the ISC License.
 
 ---
+## 👨‍💻 Author
 
+Built by Kashish Bhutia
 
